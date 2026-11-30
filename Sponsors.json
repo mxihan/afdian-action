@@ -1,6 +1,15 @@
 ﻿{
   "SponsorsList": [
     {
+      "UserId": "3961ee7cecc911f189ea5254001e7c00",
+      "AvatarUrl": "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png?imageView2/1/w/120/h/120",
+      "Name": "爱发电用户_Y9km",
+      "SponsorshipCount": 1,
+      "TotalMoney": 5.0,
+      "Remarks": "",
+      "CurrentPlan": "自选方案"
+    },
+    {
       "UserId": "d73e5be2f36111eba24b52540025c377",
       "AvatarUrl": "https://pic1.afdiancdn.com/user/d73e5be2f36111eba24b52540025c377/avatar/a22bec5623b8276adf13a9eec34b625f_w480_h480_s115.jpeg?imageView2/1/w/120/h/120",
       "Name": "MasterFHC",
@@ -1801,5 +1810,5 @@
       "CurrentPlan": ""
     }
   ],
-  "UpdateTime": "2026-11-30 15:52:48"
+  "UpdateTime": "2026-12-01 05:08:42"
 }
