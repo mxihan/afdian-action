@@ -79,7 +79,7 @@
       "SponsorshipCount": 1,
       "TotalMoney": 30.0,
       "Remarks": "がんばれ~",
-      "CurrentPlan": "迷你月卡"
+      "CurrentPlan": ""
     },
     {
       "UserId": "032b17da590211f1a34852540025c377",
@@ -1810,5 +1810,5 @@
       "CurrentPlan": ""
     }
   ],
-  "UpdateTime": "2026-12-10 17:21:29"
+  "UpdateTime": "2026-12-12 04:40:35"
 }
